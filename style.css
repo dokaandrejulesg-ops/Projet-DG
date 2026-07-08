@@ -1,0 +1,136 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #1f3d16 0%, #94b16a 45%, #e4f0d8 100%);
+    color: #1b2642;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.background-text {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+    z-index: 0;
+    overflow: hidden;
+}
+
+.background-text span {
+    font-size: clamp(4rem, 10vw, 12rem);
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.25em;
+    opacity: 0.08;
+    white-space: nowrap;
+    background: linear-gradient(90deg, #2f4f2f, #4b5320, #52734d, #6fa76f);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    margin: 0 1.5rem;
+    animation: slideText 16s linear infinite;
+}
+
+.background-text span:nth-child(2) {
+    animation-delay: 8s;
+}
+
+.login-page {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 20px;
+    position: relative;
+    z-index: 1;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 380px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 18px;
+    padding: 32px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+    backdrop-filter: blur(10px);
+}
+
+.login-card h1 {
+    margin-top: 0;
+    margin-bottom: 12px;
+    font-size: 28px;
+}
+
+.login-card p {
+    margin-bottom: 24px;
+    line-height: 1.5;
+}
+
+.login-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    border: 1px solid #d7e2ee;
+    border-radius: 12px;
+    background: #f8fbff;
+    font-size: 15px;
+}
+
+.login-form input:focus {
+    outline: none;
+    border-color: #4a90e2;
+    box-shadow: 0 0 0 4px rgba(74, 144, 226, 0.12);
+}
+
+.login-form button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    background: #1d72b8;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.login-form button:hover {
+    background: #165a9a;
+}
+
+.login-help {
+    margin-top: 18px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.login-help a {
+    color: #1d72b8;
+    text-decoration: none;
+}
+
+.login-help a:hover {
+    text-decoration: underline;
+}
+
+@keyframes slideText {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
